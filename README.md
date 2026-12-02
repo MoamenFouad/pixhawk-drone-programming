@@ -25,7 +25,3 @@ cd ardupilot
 ./waf configure --board sitl && ./waf copter
 cd ArduCopter && sim_vehicle.py -v ArduCopter --console --map
 ```
-
-## Author
-
-Moamen A. Fouad Ali, E-JUST
