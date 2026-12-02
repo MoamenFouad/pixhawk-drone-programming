@@ -1,0 +1,4 @@
+pymavlink
+MAVProxy
+pygame
+matplotlib
